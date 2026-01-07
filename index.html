@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weekly Timetable</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #f0f4f8, #d9e4ec);
+      margin: 0;
+      padding: 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .timetable-container {
+      width: 90%;
+      max-width: 1000px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      overflow: hidden;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    h2 {
+      text-align: center;
+      background: #0078d7;
+      color: #fff;
+      margin: 0;
+      padding: 20px;
+      font-size: 1.8em;
+      letter-spacing: 1px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      padding: 14px 18px;
+      text-align: center;
+    }
+
+    th {
+      background: #0078d7;
+      color: #fff;
+      text-transform: uppercase;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    tr:nth-child(even) {
+      background: #f9fbfc;
+    }
+
+    tr:nth-child(odd) {
+      background: #eef3f7;
+    }
+
+    td {
+      color: #333;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    tr:hover td {
+      background: #d0e7ff;
+      transform: scale(1.02);
+    }
+
+    td, th {
+      border-bottom: 1px solid #ddd;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    tr:first-of-type td {
+      font-weight: bold;
+      color: #0078d7;
+    }
+  </style>
+</head>
+<body>
+  <div class="timetable-container">
+    <h2>Weekly Timetable</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>📅 Day</th>
+          <th>🍳 Cooking</th>
+          <th>🍽️ Utensils Cleaning</th>
+          <th>🥕 Vegetable Cutting</th>
+          <th>🧹 Sweeping</th>
+          <th>🛒 Market Visits</th>
+          <th>🧼 Mopping</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Sunday</td>
+          <td>Shyam</td>
+          <td>Shyam</td>
+          <td>Sangeeth</td>
+          <td>Roy</td>
+          <td></td>
+          <td>Sangeeth, Sankarsh</td>
+        </tr>
+        <tr>
+          <td>Monday</td>
+          <td>Sangeeth</td>
+          <td>Sankarsh</td>
+          <td>Roy</td>
+          <td>Shyam</td>
+          <td></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Tuesday</td>
+          <td>Roy</td>
+          <td>Shyam</td>
+          <td>Sangeeth</td>
+          <td></td>
+          <td>Sankarsh, Shyam</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Wednesday</td>
+          <td>Sangeeth</td>
+          <td>Roy</td>
+          <td>Shyam</td>
+          <td>Sankarsh</td>
+          <td></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Thursday</td>
+          <td>Sankarsh</td>
+          <td>Sangeeth</td>
+          <td>Roy</td>
+          <td></td>
+          <td>Roy, Sangeeth</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Friday</td>
+          <td>Sangeeth</td>
+          <td>Sankarsh</td>
+          <td>Sankarsh</td>
+          <td>Roy</td>
+          <td></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Saturday</td>
+          <td>Roy</td>
+          <td>Shyam</td>
+          <td>Sankarsh</td>
+          <td>Sangeeth</td>
+          <td></td>
+          <td></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
